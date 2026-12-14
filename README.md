@@ -31,7 +31,8 @@ An experimental low-latency RTMP transport over reliable UDP, with FFmpeg and ng
 - **Streaming media & CDN:** VOD, live streaming, distributed media delivery, edge caching, origin and relay services, HLS, RTMP.
 - **Media servers & delivery platforms:** SRS (Simple Realtime Server), NGINX, OpenResty, crtmpserver (CRTMPServer).
 - **Media processing:** FFmpeg, GStreamer, Opus, AAC, live streaming and transcoding.
-- **Systems engineering:** C/C++, Go, Linux networking, asynchronous I/O, concurrency and observability.
+- **Programming languages & runtimes:** C, C++, Go, Python, JavaScript, TypeScript, Node.js.
+- **Systems engineering:** Linux networking, asynchronous I/O, concurrency and observability.
 
 ## Current focus
 

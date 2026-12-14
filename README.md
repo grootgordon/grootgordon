@@ -6,6 +6,8 @@ I build and scale end-to-end media infrastructure, from streaming CDN and video 
 
 My engineering background includes 10+ years of streaming media CDN development, specializing in video-on-demand (VOD) and live streaming, as well as 6+ years of RTC engineering and architecture at JD Technology. My current focus is AI realtime infrastructure, bringing together media distribution, reliable transport, and interactive voice systems, as well as AI-native software engineering for high-quality delivery.
 
+**Contact:** WeChat: `grootgordon` · Email: [grootgordon@gmail.com](mailto:grootgordon@gmail.com)
+
 ## Featured projects
 
 ### [LiveKit Voice Agent](https://github.com/grootgordon/livekit-voice-agent-cn)

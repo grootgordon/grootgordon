@@ -1,0 +1,36 @@
+# Hi, I'm Gordon
+
+**RTC & AI Realtime Infrastructure Engineer**
+
+I build low-latency media transport systems, real-time communication infrastructure, and voice AI applications. My background spans over a decade in streaming media and networking, including six years of RTC engineering and architecture at JD Technology.
+
+## Featured projects
+
+### [LiveKit Voice Agent](https://github.com/grootgordon/livekit-voice-agent-cn)
+
+A real-time voice agent prototype for the Chinese AI model ecosystem, built with LiveKit, Python, React, and native Android (Kotlin).
+
+- Streaming ASR → LLM → TTS pipeline, with custom Volcengine ASR and TTS integrations.
+- DeepSeek, MiniMax, and local sherpa-onnx speech synthesis integration.
+- Web and Android clients; supports self-hosted LiveKit and LiveKit Cloud.
+
+### [RTMP over KCP](https://github.com/grootgordon/rtmp-over-kcp)
+
+An experimental low-latency RTMP transport over reliable UDP, with FFmpeg and nginx-rtmp integrations.
+
+- [FFmpeg protocol extension](https://github.com/grootgordon/ffmpeg-rtmp-over-kcp) for `kcp://` and `rtmpk://` URLs.
+- [nginx-rtmp extension](https://github.com/grootgordon/nginx-rtmp-module-kcp) for KCP/UDP ingress.
+- Shared handshake, unit and smoke tests, Wireshark tooling, and [weak-network experiments](https://github.com/grootgordon/rtmp-over-kcp/blob/main/weaknet/WEAK_NETWORK_TESTING.md).
+
+## Engineering expertise
+
+- **Real-time communication:** WebRTC, RTP/RTCP, SFU/MCU, mediasoup, LiveKit, Janus, FreeSWITCH.
+- **Media transport:** reliable UDP, SCTP, DTLS/SRTP, weak-network optimization, distributed media relays.
+- **Media processing:** FFmpeg, GStreamer, Opus, AAC, live streaming and transcoding.
+- **Systems engineering:** C/C++, Go, Linux networking, asynchronous I/O, concurrency and observability.
+
+## Current focus
+
+- Low-latency conversational AI and real-time multimodal interaction.
+- RTC SDK architecture, transport abstraction, and audio quality under challenging network conditions.
+- End-to-end latency measurement, interruption handling, and reliability for voice agents.

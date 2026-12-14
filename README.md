@@ -35,6 +35,13 @@ An experimental low-latency RTMP transport over reliable UDP, with FFmpeg and ng
 - **Programming languages & runtimes:** C, C++, Go, Python, JavaScript, TypeScript, Node.js.
 - **Systems engineering:** Linux networking, asynchronous I/O, concurrency and observability.
 
+## Selected professional experience
+
+- **Global RTC infrastructure:** designed and developed cross-region SFU cascading, reliable UDP media transport, RTC SDK components, and interoperability between real-time conferencing and media services.
+- **Agentic RTC AIOps:** built AI-assisted diagnostics that combine observability data, domain object models, and expert troubleshooting knowledge. Natural-language investigation reduced typical troubleshooting from hours to minutes.
+- **Real-time media gateways:** developed RTC-to-RTMP media pipelines with audio transcoding, media timestamp handling, and audio/video synchronization for interactive live streaming.
+- **Large-scale streaming delivery:** built and optimized live and VOD CDN infrastructure and led technical support for major live events, from initial deployment to high-concurrency production operation.
+
 ## Engineering approach
 
 - **0-to-1 system building:** designing and building end-to-end CDN, live streaming, VOD, and RTC conferencing systems, from architecture and implementation to deployment.
@@ -55,4 +62,5 @@ I practice AI-native software engineering across the full software delivery life
 - Low-latency conversational AI and real-time multimodal interaction.
 - RTC SDK architecture, transport abstraction, and audio quality under challenging network conditions.
 - End-to-end latency measurement, interruption handling, and reliability for voice agents.
+- Agentic AIOps for real-time media quality, observability, and root-cause diagnosis.
 - AI-native engineering: parallel multi-project development, automated acceptance testing, and quality-driven software delivery.

@@ -2,7 +2,7 @@
 
 **RTC & AI Realtime Infrastructure Engineer**
 
-I build scalable streaming media infrastructure, low-latency media transport systems, and real-time communication platforms for voice AI and interactive applications.
+I build and scale end-to-end media infrastructure, from streaming CDN and video delivery platforms to low-latency real-time communication and voice AI systems.
 
 My engineering background includes 10+ years of streaming media CDN development, specializing in video-on-demand (VOD) and live streaming, as well as 6+ years of RTC engineering and architecture at JD Technology. My current focus is AI realtime infrastructure, bringing together media distribution, reliable transport, and interactive voice systems, as well as AI-native software engineering for high-quality delivery.
 
@@ -29,10 +29,18 @@ An experimental low-latency RTMP transport over reliable UDP, with FFmpeg and ng
 - **Real-time communication:** WebRTC, RTP/RTCP, SFU/MCU, mediasoup, LiveKit, Janus, FreeSWITCH.
 - **Media transport:** reliable UDP, SCTP, DTLS/SRTP, weak-network optimization, distributed media relays.
 - **Streaming media & CDN:** VOD, live streaming, distributed media delivery, edge caching, origin and relay services, HLS, RTMP.
-- **Media servers & delivery platforms:** SRS (Simple Realtime Server), NGINX, OpenResty, crtmpserver (CRTMPServer).
+- **Media servers, caching & delivery platforms:** Squid Cache, NGINX, OpenResty, SRS (Simple Realtime Server), crtmpserver (CRTMPServer).
+- **Storage infrastructure:** MinIO, SeaweedFS.
 - **Media processing:** FFmpeg, GStreamer, Opus, AAC, live streaming and transcoding.
 - **Programming languages & runtimes:** C, C++, Go, Python, JavaScript, TypeScript, Node.js.
 - **Systems engineering:** Linux networking, asynchronous I/O, concurrency and observability.
+
+## Engineering approach
+
+- **0-to-1 system building:** designing and building end-to-end CDN, live streaming, VOD, and RTC conferencing systems, from architecture and implementation to deployment.
+- **1-to-N scaling:** evolving systems from initial adoption to high-concurrency production workloads, addressing performance bottlenecks, capacity, reliability, and operational challenges.
+- **Production reliability:** hands-on experience with large-scale live-event delivery, fault diagnosis, and continuous improvement of production systems.
+- **End-to-end ownership:** taking responsibility for engineering outcomes, investigating complex problems to their root causes, and driving solutions through validation and delivery.
 
 ## AI-native software engineering
 

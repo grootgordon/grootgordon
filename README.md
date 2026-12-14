@@ -2,7 +2,9 @@
 
 **RTC & AI Realtime Infrastructure Engineer**
 
-I build low-latency media transport systems, real-time communication infrastructure, and voice AI applications. My background spans over a decade in streaming media and networking, including six years of RTC engineering and architecture at JD Technology.
+I build scalable streaming media infrastructure, low-latency media transport systems, and real-time communication platforms for voice AI and interactive applications.
+
+My engineering background includes 10+ years of streaming media CDN development, specializing in video-on-demand (VOD) and live streaming, as well as 6+ years of RTC engineering and architecture at JD Technology. My current focus is AI realtime infrastructure, bringing together media distribution, reliable transport, and interactive voice systems.
 
 ## Featured projects
 
@@ -26,6 +28,8 @@ An experimental low-latency RTMP transport over reliable UDP, with FFmpeg and ng
 
 - **Real-time communication:** WebRTC, RTP/RTCP, SFU/MCU, mediasoup, LiveKit, Janus, FreeSWITCH.
 - **Media transport:** reliable UDP, SCTP, DTLS/SRTP, weak-network optimization, distributed media relays.
+- **Streaming media & CDN:** VOD, live streaming, distributed media delivery, edge caching, origin and relay services, HLS, RTMP.
+- **Media servers & delivery platforms:** SRS (Simple Realtime Server), NGINX, OpenResty, crtmpserver (CRTMPServer).
 - **Media processing:** FFmpeg, GStreamer, Opus, AAC, live streaming and transcoding.
 - **Systems engineering:** C/C++, Go, Linux networking, asynchronous I/O, concurrency and observability.
 

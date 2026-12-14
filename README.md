@@ -36,13 +36,15 @@ An experimental low-latency RTMP transport over reliable UDP, with FFmpeg and ng
 
 ## AI-native software engineering
 
-I am exploring agent-driven software development across the full delivery lifecycle: requirements discovery, architecture and implementation, code review, automated testing, user acceptance testing (UAT), and iterative delivery.
+I practice AI-native software engineering across the full software delivery lifecycle, from requirements and architecture to implementation, testing, acceptance, and iterative delivery.
 
-My recent hands-on work on a retail gold-recycling management system includes translating real operational workflows into software, validating business rules and exception paths, and refining the system through feedback from frontline users. I use AI coding agents such as Codex and Claude Code to accelerate development while keeping human review, domain correctness, and acceptance criteria central to engineering quality.
+- **Parallel multi-project development:** coordinating AI coding agents across concurrent projects and independent engineering workstreams, with clear task boundaries and controlled integration.
+- **Agent-driven quality engineering:** AI-assisted code review, automated regression and end-to-end testing, exception-path validation, and acceptance testing based on explicit requirements and criteria.
+- **High-quality delivery:** using tools such as Codex and Claude Code to accelerate development while maintaining human oversight, engineering correctness, and verifiable delivery outcomes.
 
 ## Current focus
 
 - Low-latency conversational AI and real-time multimodal interaction.
 - RTC SDK architecture, transport abstraction, and audio quality under challenging network conditions.
 - End-to-end latency measurement, interruption handling, and reliability for voice agents.
-- AI-native development workflows, agent-assisted testing, and acceptance-driven software delivery.
+- AI-native engineering: parallel multi-project development, automated acceptance testing, and quality-driven software delivery.

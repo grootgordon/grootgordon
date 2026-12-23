@@ -1,10 +1,10 @@
-# Hi, I'm Gordon
+# Gordon | Media Infrastructure Engineer
 
-**RTC & AI Realtime Infrastructure Engineer**
+**Video Platforms & CDN · Real-Time Communication (RTC) · Voice AI**
 
-I build and scale end-to-end media infrastructure, from streaming CDN and video delivery platforms to low-latency real-time communication and voice AI systems.
+I have 10+ years of experience building and scaling CDNs for video on demand (VOD) and live streaming. At JD Technology, I’ve spent 6+ years designing and building RTC systems, from client SDKs to cross-region media relays.
 
-My engineering background includes 10+ years of streaming media CDN development, specializing in video-on-demand (VOD) and live streaming, as well as 6+ years of RTC engineering and architecture at JD Technology. My current focus is AI realtime infrastructure, bringing together media distribution, reliable transport, and interactive voice systems, as well as AI-native software engineering for high-quality delivery.
+I’m building [OpenVaaS](https://github.com/grootgordon/OpenVaaS), a self-hosted video platform in Go that handles uploads, FFmpeg transcoding, and signed HLS delivery at the edge. With [LiveKit Voice Agent](https://github.com/grootgordon/livekit-voice-agent-cn), I’m exploring how to make voice agents respond faster and handle interruptions naturally.
 
 **Contact:** WeChat: `grootgordon` · Email: [grootgordon@gmail.com](mailto:grootgordon@gmail.com)
 

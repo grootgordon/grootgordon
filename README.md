@@ -6,7 +6,7 @@ I have 10+ years of experience building and scaling CDNs for video on demand (VO
 
 I’m building [OpenVaaS](https://github.com/grootgordon/OpenVaaS), a self-hosted video platform in Go that handles uploads, FFmpeg transcoding, and signed HLS delivery at the edge. With [LiveKit Voice Agent](https://github.com/grootgordon/livekit-voice-agent-cn), I’m exploring how to make voice agents respond faster and handle interruptions naturally.
 
-**Contact:** WeChat: `grootgordon` · Email: [grootgordon@gmail.com](mailto:grootgordon@gmail.com)
+**Contact:** WeChat: `grootgordon` · Email: [liubin123@gmail.com](mailto:liubin123@gmail.com)
 
 ## Featured projects
 

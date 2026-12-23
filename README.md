@@ -18,6 +18,14 @@ A real-time voice agent prototype for the Chinese AI model ecosystem, built with
 - DeepSeek, MiniMax, and local sherpa-onnx speech synthesis integration.
 - Web and Android clients; supports self-hosted LiveKit and LiveKit Cloud.
 
+### [OpenVaaS](https://github.com/grootgordon/OpenVaaS)
+
+A self-hosted video-on-demand platform written in Go, with FFmpeg transcoding and signed HLS playback.
+
+- [OpenVOD](https://github.com/grootgordon/OpenVaaS/blob/main/docs/api/API-VOD.md) manages video uploads, renditions, and playback permissions.
+- [OpenMPS](https://github.com/grootgordon/OpenVaaS/blob/main/docs/api/API-MPS.md) can run independently to transcode videos, extract thumbnails, and apply watermarks directly from object storage.
+- Edge verifies playback signatures and caches HLS playlists and segments.
+
 ### [RTMP over KCP](https://github.com/grootgordon/rtmp-over-kcp)
 
 An experimental low-latency RTMP transport over reliable UDP, with FFmpeg and nginx-rtmp integrations.

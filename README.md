@@ -4,7 +4,7 @@
 
 I have 10+ years of experience building and scaling CDNs for video on demand (VOD) and live streaming. At JD Technology, I’ve spent 6+ years designing and building RTC systems, from client SDKs to cross-region media relays.
 
-I’m building [OpenVaaS](https://github.com/grootgordon/OpenVaaS), a self-hosted video platform in Go that handles uploads, FFmpeg transcoding, and signed HLS delivery at the edge. With [LiveKit Voice Agent](https://github.com/grootgordon/livekit-voice-agent-cn), I’m exploring how to make voice agents respond faster and handle interruptions naturally.
+I’m building [OpenVaaS](https://github.com/grootgordon/OpenVaaS), a self-hosted platform for video uploads, FFmpeg transcoding, and signed HLS delivery at the edge. With [LiveKit Voice Agent](https://github.com/grootgordon/livekit-voice-agent-cn), I’m exploring how to make voice agents respond faster and handle interruptions naturally.
 
 **Contact:** WeChat: `grootgordon` · Email: [liubin123@gmail.com](mailto:liubin123@gmail.com)
 
@@ -20,11 +20,11 @@ A real-time voice agent prototype for the Chinese AI model ecosystem, built with
 
 ### [OpenVaaS](https://github.com/grootgordon/OpenVaaS)
 
-A self-hosted video-on-demand platform written in Go, with FFmpeg transcoding and signed HLS playback.
+A self-hosted video-on-demand platform built with Go, FFmpeg, and OpenResty.
 
 - [OpenVOD](https://github.com/grootgordon/OpenVaaS/blob/main/docs/api/API-VOD.md) manages video uploads, renditions, and playback permissions.
 - [OpenMPS](https://github.com/grootgordon/OpenVaaS/blob/main/docs/api/API-MPS.md) can run independently to transcode videos, extract thumbnails, and apply watermarks directly from object storage.
-- Edge verifies playback signatures and caches HLS playlists and segments.
+- [Edge](https://github.com/grootgordon/OpenVaaS/blob/main/docs/design/EDGE.md) uses OpenResty (NGINX + LuaJIT) to verify signed playback URLs and cache HLS playlists and segments.
 
 ### [RTMP over KCP](https://github.com/grootgordon/rtmp-over-kcp)
 
